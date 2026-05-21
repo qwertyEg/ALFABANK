@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Data (содержит коммерческие данные, не коммитим)
+X_train_v1.csv
+y_train_v1.csv
+*.parquet
+
+# Virtualenv
+.venv/
+venv/
+env/
